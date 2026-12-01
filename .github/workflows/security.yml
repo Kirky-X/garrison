@@ -252,6 +252,6 @@ jobs:
         # （"Getting action download info" 阶段）即失败，step 级
         # continue-on-error 拦不住该阶段，job 以 setup 失败收场，
         # 本仓 Security workflow 因此长红（run 39447128551 及 rerun 实证）。
-        uses: zizmorcore/zizmor-action@45d7276c9ca790aabd705e31ca99c6185c3e76dd # v0.8.1
+        uses: zizmorcore/zizmor-action@1b4550e929643b8b26a62303c6bd64814271a4f1 # v0.9.2
         with:
           persona: regular
